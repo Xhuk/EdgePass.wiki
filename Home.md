@@ -5,6 +5,7 @@ Browsable mirror of the repository's `docs/` folder. The repository is the sourc
 - [BACKUP](BACKUP)
 - [DISTRIBUTION](DISTRIBUTION)
 - [OPERATIONS.es](OPERATIONS.es)
+- [OPERATIONS](OPERATIONS)
 - [PREREQUISITES](PREREQUISITES)
 - [PUBLIC-PLAN](PUBLIC-PLAN)
 - [SECURITY](SECURITY)
