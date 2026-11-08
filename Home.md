@@ -1,1 +1,13 @@
-Welcome to the EdgePass wiki!
+﻿# edgePass wiki
+
+Browsable mirror of the repository's `docs/` folder. The repository is the source of truth.
+
+- [BACKUP](BACKUP)
+- [DISTRIBUTION](DISTRIBUTION)
+- [OPERATIONS.es](OPERATIONS.es)
+- [PREREQUISITES](PREREQUISITES)
+- [PUBLIC-PLAN](PUBLIC-PLAN)
+- [SECURITY](SECURITY)
+- [STACK](STACK)
+- [TOGGLE-CONTRACT](TOGGLE-CONTRACT)
+- [WINGET-SUBMISSION](WINGET-SUBMISSION)
